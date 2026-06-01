@@ -1,0 +1,30 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Node
+node_modules/
+
+# Build files
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+# Firebase secrets
+firebase_key.json
+backend/app/core/firebase_key.json
+
+# Environment files
+.env
+.env.local
+firebase_key.json
+backend/app/core/firebase_key.json
